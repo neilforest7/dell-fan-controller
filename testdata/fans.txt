@@ -1,0 +1,7 @@
+Fan1 RPM         | 30h | ok  |  7.1 | 6240 RPM
+Fan2 RPM         | 31h | ok  |  7.1 | 6360 RPM
+Fan3 RPM         | 32h | ok  |  7.1 | 6360 RPM
+Fan4 RPM         | 33h | ok  |  7.1 | 6240 RPM
+Fan5 RPM         | 34h | ok  |  7.1 | 6360 RPM
+Fan6 RPM         | 35h | ok  |  7.1 | 6360 RPM
+Fan Redundancy   | 75h | ok  |  7.1 | Fully Redundant

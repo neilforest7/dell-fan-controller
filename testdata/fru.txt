@@ -1,0 +1,6 @@
+FRU Device Description : Builtin FRU Device (ID 0)
+ Board Mfg             : DELL
+ Board Product         : PowerEdge R730xd
+ Product Manufacturer  : DELL
+ Product Name          : PowerEdge R730xd
+ Product Version       : 01

@@ -1,0 +1,14 @@
+SEL              | na         | discrete   | na    | na        | na        | na        | na        | na        | na
+Intrusion        | 0x0        | discrete   | 0x0080| na        | na        | na        | na        | na        | na
+Fan1 RPM         | 6240.000   | RPM        | ok    | na        | 360.000   | 600.000   | na        | na        | na
+Fan2 RPM         | 6360.000   | RPM        | ok    | na        | 360.000   | 600.000   | na        | na        | na
+Fan3 RPM         | 6360.000   | RPM        | ok    | na        | 360.000   | 600.000   | na        | na        | na
+Inlet Temp       | 27.000     | degrees C  | ok    | na        | -7.000    | 3.000     | 42.000    | 47.000    | na
+CPU Usage        | 17.000     | percent    | ok    | na        | na        | na        | 101.000   | na        | na
+Exhaust Temp     | 35.000     | degrees C  | ok    | na        | 0.000     | 0.000     | 70.000    | 75.000    | na
+Temp             | 48.000     | degrees C  | ok    | na        | 3.000     | 8.000     | 87.000    | 92.000    | na
+Temp             | 53.000     | degrees C  | ok    | na        | 3.000     | 8.000     | 87.000    | 92.000    | na
+Pwr Consumption  | 210.000    | Watts      | ok    | na        | na        | na        | 896.000   | 980.000   | na
+Voltage 1        | 240.000    | Volts      | ok    | na        | na        | na        | na        | na        | na
+Current 1        | 0.800      | Amps       | ok    | na        | na        | na        | na        | na        | na
+Fan Redundancy   | 0x0        | discrete   | 0x0180| na        | na        | na        | na        | na        | na

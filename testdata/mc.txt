@@ -1,0 +1,5 @@
+Device ID                 : 32
+Device Revision           : 1
+Firmware Revision         : 2.50
+IPMI Version              : 2.0
+Manufacturer Name         : DELL Inc

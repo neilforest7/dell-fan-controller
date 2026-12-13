@@ -1,0 +1,10 @@
+Dell Fan Control
+Copyright 2026 neilforest7
+
+This .NET 8 WinForms implementation builds on the Dell fan control work of
+cw1997, jiafeng5513, and zzccchen. The previous controller is available at
+https://github.com/zzccchen/DellEmcFansController under the Apache License 2.0.
+
+The build downloads ipmitool 1.8.14.dell47 and its Cygwin runtime libraries
+from the DellEmcFansController v1.0.2 release. These third-party binaries are
+not included in this source repository and retain their respective licenses.

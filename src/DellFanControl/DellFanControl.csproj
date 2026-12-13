@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>DellFanControl</AssemblyName>
+    <RootNamespace>DellFanControl</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <Version>1.1.0</Version>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
+    <FileVersion>1.1.0.0</FileVersion>
+    <Product>Dell Fan Control</Product>
+    <AssemblyTitle>Dell Fan Control</AssemblyTitle>
+    <Company>Local Build</Company>
+    <Description>Dell PowerEdge 风扇转速控制器 (IPMI over LAN)</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+
+    <!-- single file / self contained publish defaults -->
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="resources\ipmitool.exe" LogicalName="ipmitool.exe" />
+    <EmbeddedResource Include="resources\cygwin1.dll" LogicalName="cygwin1.dll" />
+    <EmbeddedResource Include="resources\cyggcc_s-1.dll" LogicalName="cyggcc_s-1.dll" />
+    <EmbeddedResource Include="resources\cygz.dll" LogicalName="cygz.dll" />
+    <EmbeddedResource Include="resources\cygcrypto-0.9.8.dll" LogicalName="cygcrypto-0.9.8.dll" />
+    <!-- captured ipmitool output used by the offline demo mode -->
+    <EmbeddedResource Include="..\..\testdata\sensor.txt" LogicalName="sample.sensor" />
+    <EmbeddedResource Include="..\..\testdata\fans.txt" LogicalName="sample.fans" />
+    <EmbeddedResource Include="..\..\testdata\fru.txt" LogicalName="sample.fru" />
+    <EmbeddedResource Include="..\..\testdata\mc.txt" LogicalName="sample.mc" />
+  </ItemGroup>
+
+</Project>

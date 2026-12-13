@@ -1,0 +1,16 @@
+.local/
+.vs/
+.vscode/
+**/bin/
+**/obj/
+dist/
+src/DellFanControl/resources/
+*.user
+*.suo
+*.log
+*.zip
+*.exe
+*.dll
+.env*
+config.ini
+settings.json
